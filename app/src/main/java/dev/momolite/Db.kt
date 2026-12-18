@@ -1,3 +1,4 @@
+// © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 package dev.momolite
 
 import android.content.ContentValues

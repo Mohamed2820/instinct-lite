@@ -1,5 +1,7 @@
 # instinct-lite
 
+**العربية: [README.ar.md](README.ar.md)**
+
 A small, free, open-source Android assistant app with an Arabic (RTL) chat screen, saved conversations and local reminders.
 
 **Independent project.** instinct-lite is written from scratch by its author. It is not affiliated with, endorsed by, or derived from any commercial assistant product, and it contains none of their code, prompts or assets.
